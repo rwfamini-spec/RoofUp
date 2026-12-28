@@ -14,7 +14,7 @@ mkdir -p "$ANDROID_JAR_DIR"
 
 if [ ! -f "$ANDROID_JAR_DIR/android.jar" ]; then
     curl -L -o "$PLATFORM_ZIP" \
-        "https://dl.google.com/android/repository/platform-33_r02.zip"
+        "https://dl.google.com/android/repository/platform-33-ext3_r03.zip"
     unzip -j "$PLATFORM_ZIP" "android-13/android.jar" -d "$ANDROID_JAR_DIR/"
     rm -f "$PLATFORM_ZIP"
     echo "   android.jar saved to $ANDROID_JAR_DIR/android.jar"
