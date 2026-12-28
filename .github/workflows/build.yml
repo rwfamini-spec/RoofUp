@@ -51,7 +51,7 @@ jobs:
             src/com/example/hello/MainActivity.java
 
           "$BT/d8" --lib "$JAR" \
-            --output build/dex build/obj
+            --output build/dex build/obj/com/example/hello/*.class
 
           zip -j build/app-unsigned.apk build/dex/classes.dex
 
